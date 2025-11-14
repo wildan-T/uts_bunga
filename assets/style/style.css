@@ -1,0 +1,113 @@
+body {
+    padding: 0;
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.nav{
+    display: flex;
+    font-size: 1rem;
+    flex-direction: column;
+    line-height: .2rem;
+    text-align: center;
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}
+
+.menu{
+ padding: 1rem;
+ 
+}
+
+.in {
+    
+    display: flex;
+    list-style: none;
+    margin: auto 31%;
+
+    
+}
+
+.menu li a{
+    padding: 0.2rem;
+    border-radius: 8px ; 
+    margin-bottom: 10px;
+    box-shadow: 0 0.1rem 0 rgba(255, 255, 255, 0.5);
+    margin-left: 3rem;   
+    text-decoration: none;
+    transition: .5s; 
+    color: white;
+}
+
+.menu a:hover {
+    background-color:red ;
+}
+
+.badan {
+    height: 3.66rem;
+    color: white;
+}
+
+.foot{
+    margin-top: 18.6rem;
+    
+}
+
+footer {
+    
+    text-align: center;
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    padding: 0.1rem;
+}
+
+
+/* home */
+
+.home {
+    background-size: cover;
+    background-image: url(../img/background-login.jpg);
+}
+
+.info {
+    opacity: 0.6;
+    position: relative;
+    margin-top: 1rem;
+    text-align: center;
+    top: 7rem;
+    color: white;
+    text-shadow: 0 0 1rem rgba(0, 0, 0, 0.5);
+}
+
+span {
+    color: red;
+}
+
+/* m1 */
+form {
+    display: flex;
+    text-align: center;
+    margin-right: 2.4rem;
+}
+
+input {
+    line-height: 0.4rem;
+    text-align: center;
+    padding: .4rem;
+    opacity: .8;
+    border-radius: .5rem;
+
+}
+
+
+button{
+    background-color: green;
+    border-radius: .5rem;
+}
+
+button:hover{
+    background-color: red;
+    transition: 1.2s;
+}
