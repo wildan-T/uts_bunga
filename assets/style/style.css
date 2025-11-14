@@ -4,6 +4,9 @@ body {
     height: 100%;
     width: 100%;
     font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 .nav{
@@ -46,13 +49,13 @@ body {
 }
 
 .badan {
-    height: 3.66rem;
+    flex: 1;
+    padding: 20px;
     color: white;
 }
 
 .foot{
-    margin-top: 18.6rem;
-    
+    margin-top: 0;
 }
 
 footer {
@@ -68,7 +71,7 @@ footer {
 
 .home {
     background-size: cover;
-    background-image: url(../img/background-login.jpg);
+    background-image: url(../img/background.jpg);
 }
 
 .info {

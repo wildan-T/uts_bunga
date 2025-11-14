@@ -74,7 +74,7 @@ if(isset($_POST['simpan'])){
                 <input type="text" name="jurusan" id="jurusan" placeholder="JURUSAN" size="40" value="<?= $mhs['jurusan'] ?>">
             </li><br>
             <li>
-                <button type="submit" name="simpan">TAMBAH!</button>
+                <button type="submit" name="simpan">SIMPAN!</button>
             </li>
         </ul>
     </form>

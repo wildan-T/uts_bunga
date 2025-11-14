@@ -56,14 +56,27 @@ if (is_dir('uploads')) {
                 <th>No</th>
                 <th>Nama File</th>
                 <th>Preview</th>
-                <th>Download</th>
+                <th>Opsi</th>
             </tr>
             <?php $no = 1; foreach ($files as $file): ?>
             <tr>
                 <td><?= $no++; ?></td>
                 <td><?= htmlspecialchars($file); ?></td>
                 <td><img src="uploads/<?= htmlspecialchars($file); ?>" width="100"></td>
-                <td><a href="download.php?file=<?= urlencode($file); ?>">Download</a></td>
+                <td>
+                <a href="home/m2/download.php?file=<?= urlencode($file); ?>" 
+                   class="btn-download" 
+                   style="background: #007bff; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px; margin-right: 5px;">
+                   Download
+                </a>
+
+                <a href="home/m2/hapus.php?file=<?= urlencode($file); ?>" 
+                   onclick="return confirm('Yakin ingin menghapus gambar ini secara permanen?')"
+                   class="btn-hapus"
+                   style="background: #dc3545; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;">
+                   Hapus
+                </a>
+            </td>
             </tr>
             <?php endforeach; ?>
         </table>

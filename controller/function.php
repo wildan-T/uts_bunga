@@ -30,9 +30,9 @@ function tambah($data){
     $nomor_wa = htmlspecialchars($data['nomor_wa']);
     $jurusan = htmlspecialchars($data['jurusan']);
 
-    $query = "INSERT INTO mahasiswa 
+    $query = "INSERT INTO mahasiswa(nama, nim, alamat, nomor_wa, jurusan) 
                 VALUES
-                ('','$nama','$nim','$alamat','$nomor_wa','$jurusan')";
+                ('$nama','$nim','$alamat','$nomor_wa','$jurusan')";
     mysqli_query($conn,$query);
 
    return mysqli_affected_rows($conn);
@@ -52,14 +52,14 @@ function edit($data){
     $nama = htmlspecialchars($data['nama']);
     $nim = htmlspecialchars($data['nim']);
     $alamat = htmlspecialchars($data['alamat']);
-    $nomor_wa = htmlspecialchars($data['nomor_Wa']);
+    $nomor_wa = htmlspecialchars($data['nomor_wa']);
     $jurusan = htmlspecialchars($data['jurusan']);
 
     $query = "UPDATE mahasiswa SET
                 nama = '$nama',
                 nim = '$nim',
                 alamat = '$alamat',
-                no_wa = '$nomor_wa',
+                nomor_wa = '$nomor_wa',
                 jurusan ='$jurusan'
                 WHERE id = '$id';
                 ";
